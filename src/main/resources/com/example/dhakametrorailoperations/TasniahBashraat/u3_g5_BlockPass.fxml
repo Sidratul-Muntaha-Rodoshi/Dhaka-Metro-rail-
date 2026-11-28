@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="624.0" prefWidth="821.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dhakametrorailoperations.TasniahBashraat.u3_g5_BlockPassViewController">
+   <children>
+      <Text layoutX="44.0" layoutY="80.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Enter Pass ID:" />
+      <Text layoutX="299.0" layoutY="27.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Block Passenger MRT Pass">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Text>
+      <TextField fx:id="searchTextField" layoutX="166.0" layoutY="63.0" />
+      <Text layoutX="44.0" layoutY="123.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Reference Number:" />
+      <Text layoutX="44.0" layoutY="163.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Passenger Name:" />
+      <Text layoutX="44.0" layoutY="200.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Pass ID:" />
+      <Text layoutX="44.0" layoutY="236.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Pass Category:" />
+      <Text layoutX="44.0" layoutY="278.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Pass Status:" />
+      <Text layoutX="44.0" layoutY="317.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Blocking Reason:" />
+      <Text layoutX="44.0" layoutY="358.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Description:" />
+      <Text layoutX="44.0" layoutY="399.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Request Status:" />
+      <Label fx:id="referenceNumberLabel" layoutX="166.0" layoutY="110.0" text="Ref Number" />
+      <Label fx:id="passengerNameLabel" layoutX="166.0" layoutY="150.0" text="Name" />
+      <Label fx:id="passIdLabel" layoutX="166.0" layoutY="187.0" text="ID" />
+      <Label fx:id="passCategoryLabel" layoutX="166.0" layoutY="223.0" text="Category" />
+      <Label fx:id="passStatusLabel" layoutX="166.0" layoutY="265.0" text="Pass Status" />
+      <Label fx:id="blockingReasonLabel" layoutX="166.0" layoutY="304.0" text="Reason" />
+      <Label fx:id="descriptionLabel" layoutX="166.0" layoutY="345.0" text="Description" />
+      <Label fx:id="requestStatusLabel" layoutX="166.0" layoutY="386.0" text="Request Status" />
+      <Text layoutX="44.0" layoutY="444.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Blocking Date:" />
+      <Text layoutX="44.0" layoutY="482.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Remarks:" />
+      <TextArea fx:id="remarksTextArea" layoutX="105.0" layoutY="459.0" prefHeight="9.0" prefWidth="200.0" />
+      <DatePicker fx:id="blockingDatePicker" layoutX="126.0" layoutY="426.0" />
+      <Button layoutX="333.0" layoutY="63.0" mnemonicParsing="false" onAction="#handleSearchPassengerButton" text="Search Passenger" />
+      <Button layoutX="38.0" layoutY="518.0" mnemonicParsing="false" onAction="#handleBlockPassButton" text="Block MRT Pass" />
+      <Button layoutX="284.0" layoutY="518.0" mnemonicParsing="false" onAction="#handleBackToDashboardButton" text="Back to Dashboard" />
+      <Button layoutX="166.0" layoutY="518.0" mnemonicParsing="false" onAction="#handleRejectRequestButton" text="Reject Request" />
+   </children>
+</AnchorPane>
