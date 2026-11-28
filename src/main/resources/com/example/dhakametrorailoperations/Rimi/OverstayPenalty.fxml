@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dhakametrorailoperations.OverStayPenaltyController">
+   <children>
+      <TextField fx:id="ticketNumberTextField" layoutX="95.0" layoutY="14.0" />
+      <TextField fx:id="extraTimeTextField" layoutX="95.0" layoutY="64.0" />
+      <TextField fx:id="entryTimeTextField" layoutX="95.0" layoutY="114.0" />
+      <TextField fx:id="exitTimeTextField" layoutX="102.0" layoutY="166.0" />
+      <Text layoutY="32.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Ticket Number" />
+      <Text layoutX="3.0" layoutY="82.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Extra Time" />
+      <Text layoutX="14.0" layoutY="132.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Entry Time" />
+      <Text layoutX="14.0" layoutY="184.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Exit Time" />
+      <Button fx:id="calculatePenaltyButton" layoutX="347.0" layoutY="24.0" mnemonicParsing="false" onAction="#handleCalculatePenalty" text="Calculate Penalty" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dhakametrorailoperations.RechargePassController">
+   <children>
+      <TextField fx:id="passNumberTextField" layoutX="81.0" layoutY="14.0" />
+      <TextField fx:id="mobileNumberTextField" layoutX="103.0" layoutY="63.0" />
+      <TextField fx:id="rechargeAmountTextField" layoutX="140.0" layoutY="121.0" />
+      <Text layoutX="1.0" layoutY="33.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Pass Number" />
+      <Text layoutX="4.0" layoutY="81.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Mobile NAumber" />
+      <Text layoutX="26.0" layoutY="138.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Recharge Amount" />
+      <ComboBox fx:id="paymentMethodComboBox" layoutX="300.0" layoutY="15.0" prefWidth="150.0" promptText="Payment Method" />
+      <Button fx:id="rechargeButton" layoutX="348.0" layoutY="55.0" mnemonicParsing="false" onAction="#handleRecharge" text="Recharge" />
+   </children>
+</AnchorPane>

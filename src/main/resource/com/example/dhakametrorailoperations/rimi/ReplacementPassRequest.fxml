@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="$CONTROLLER_NAME$">
+   <children>
+      <TextField fx:id="policeGDNumberTextField" layoutX="150.0" layoutY="66.0" />
+      <DatePicker fx:id="gdSubmissionDatePicker" layoutX="143.0" layoutY="130.0" />
+      <ComboBox fx:id="replacementReasonComboBox" layoutX="162.0" layoutY="188.0" prefWidth="150.0" promptText="Replacement Reason" />
+      <Button fx:id="requestReplacementButton" layoutX="222.0" layoutY="236.0" mnemonicParsing="false" onAction="#handleReplacementRequest" text="Request Replacement" />
+      <Text layoutX="14.0" layoutY="32.0" strokeType="OUTSIDE" strokeWidth="0.0" />
+      <Text layoutX="14.0" layoutY="84.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Police GD Number" />
+      <ComboBox fx:id="previousPassTypeComboBox" layoutX="155.0" layoutY="15.0" prefWidth="150.0" promptText="Previous Pass Type" />
+      <Text layoutX="23.0" layoutY="148.0" strokeType="OUTSIDE" strokeWidth="0.0" text="GD Submission" />
+   </children>
+</AnchorPane>

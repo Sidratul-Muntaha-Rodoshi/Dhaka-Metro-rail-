@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dhakametrorailoperations.FineUnauthorizedTravelController">
+   <children>
+      <TextField fx:id="violationIDTextField" layoutX="139.0" layoutY="14.0" />
+      <TextField fx:id="fineAmountTextField" layoutX="146.0" layoutY="72.0" />
+      <Text layoutX="14.0" layoutY="32.0" strokeType="OUTSIDE" strokeWidth="0.0" text="vIiolation Record ID" />
+      <Text layoutX="14.0" layoutY="85.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Fine Amount" />
+      <ComboBox fx:id="validationTypeComboBox" layoutX="370.0" layoutY="15.0" prefWidth="150.0" promptText="Violation Type" />
+      <DatePicker fx:id="fineDateDatePicker" layoutX="408.0" layoutY="72.0" />
+      <Button fx:id="issueFineButton" layoutX="292.0" layoutY="138.0" mnemonicParsing="false" onAction="#handleIssueFineButton" text="Issue Fine" />
+      <Text layoutX="319.0" layoutY="90.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Fine Date" />
+   </children>
+</AnchorPane>

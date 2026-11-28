@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dhakametrorailoperations.ReleaseRecoveredPropertyController">
+   <children>
+      <TextField fx:id="claimReferenceNumTextField" layoutX="122.0" layoutY="21.0" />
+      <TextField fx:id="verificationDocumentNumTextField" layoutX="165.0" layoutY="76.0" />
+      <Text layoutY="39.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Claim Reference Num" />
+      <Text layoutY="94.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Verification Document Num" />
+      <Text layoutX="14.0" layoutY="170.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Collection Date" />
+      <DatePicker fx:id="collectionDateDatePicker" layoutX="114.0" layoutY="145.0" />
+      <ComboBox fx:id="OwnerVerificationComboBox" layoutX="384.0" layoutY="14.0" prefWidth="150.0" promptText="Owner Verification Type" />
+      <ComboBox fx:id="handoverStatusComboBox" layoutX="384.0" layoutY="76.0" prefWidth="150.0" promptText="Handover Status" />
+      <Button fx:id="releasePropertyButton" layoutX="432.0" layoutY="146.0" mnemonicParsing="false" onAction="#handleReleasePropertyButton" text="Release Property" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox prefHeight="600.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dhakametrorailoperations.SecurityOfficerDashboardController">
+
+<HBox alignment="CENTER" prefHeight="60.0" style="-fx-background-color: #087E70;">
+    <Label style="-fx-text-fill: white; -fx-font-size: 23px; -fx-font-weight: bold;" text="Dhaka Metro Rail - Security" />
+</HBox>
+
+<HBox VBox.vgrow="ALWAYS">
+
+<VBox prefWidth="250.0" spacing="12.0" style="-fx-background-color: #E4F0EF; -fx-padding: 15;">
+
+    <Button fx:id="verifyTicketButton" onAction="#openVerifyTicket" prefWidth="220" text="Verify Ticket / MRT Pass" />
+    <Button fx:id="fineUnauthorizedButton" onAction="#openFineUnauthorized" prefWidth="220" text="Fine Unauthorized Travel" />
+    <Button fx:id="securityIncidentButton" onAction="#openSecurityIncident" prefWidth="220" text="Security Incident" />
+    <Button fx:id="manageLastPropertyButton" onAction="#openManageLostProperty" prefWidth="220" text="Manage Lost Property" />
+    <Button fx:id="releaseRecoveredPropertyButton" onAction="#openReleaseRecoveredPropert" prefWidth="220" text="Release Recovered Property" />
+    <Button fx:id="restrictedAreaVisitorButton" onAction="#openRestrictedAreaVisitor" prefWidth="220" text="Restricted-Area Visitor" />
+    <Button fx:id="stationEmergencyButton" onAction="#openStationEmergency" prefWidth="220" text="Station Emergency" />
+    <Button fx:id="threatReportOCCButton" onAction="#openThreatReportOCC" prefWidth="220" text="Threat Report to OCC" />
+
+</VBox>
+
+<StackPane style="-fx-background-color: #F4FAF9;" HBox.hgrow="ALWAYS">
+    <Label style="-fx-font-size: 25px; -fx-font-weight: bold; -fx-text-fill: #087E70;" text="Welcome, Security Officer!" />
+</StackPane>
+
+</HBox>
+</VBox>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dhakametrorailoperations.ApplyNewPassController">
+   <children>
+      <TextField fx:id="dateOfBirthTextField" layoutX="133.0" layoutY="22.0" />
+      <TextField fx:id="nationalIdTextField" layoutX="133.0" layoutY="72.0" />
+      <TextField fx:id="occupationTextField" layoutX="139.0" layoutY="124.0" />
+      <Text layoutX="2.0" layoutY="35.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Date Of Birth" />
+      <Text layoutX="2.0" layoutY="77.0" strokeType="OUTSIDE" strokeWidth="0.0" text="National Id" />
+      <Text layoutX="2.0" layoutY="137.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Occupation" />
+      <ComboBox fx:id="passCatagoryComboBox" layoutX="319.0" layoutY="10.0" prefWidth="150.0" promptText="Pass Catagory" />
+      <Button fx:id="applypassButton" layoutX="394.0" layoutY="52.0" mnemonicParsing="false" onAction="#handleApplyPass" text="Apply Pass" />
+   </children>
+</AnchorPane>

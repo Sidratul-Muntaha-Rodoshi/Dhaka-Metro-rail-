@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dhakametrorailoperations.PurchesETicketController">
+   <children>
+      <TextField fx:id="passengerNameTextFieldf" layoutX="128.0" layoutY="25.0" />
+      <ComboBox fx:id="fromStationComboBox" layoutX="133.0" layoutY="75.0" prefWidth="150.0" />
+      <ComboBox fx:id="toStationComboBox" layoutX="133.0" layoutY="126.0" prefWidth="150.0" />
+      <DatePicker fx:id="travelDatePicker" layoutX="400.0" layoutY="27.0" />
+      <Button fx:id="purchaseButton" layoutX="400.0" layoutY="63.0" mnemonicParsing="false" onAction="#handlePurchaseTicket" text="Purchase Ticket" />
+      <Text layoutX="29.0" layoutY="44.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Passenger Name" />
+      <Text layoutX="17.0" layoutY="94.0" strokeType="OUTSIDE" strokeWidth="0.0" text="From Station" />
+      <Text layoutX="52.0" layoutY="144.0" strokeType="OUTSIDE" strokeWidth="0.0" text="To Station" />
+      <Text layoutX="310.0" layoutY="45.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Travel Date" />
+   </children>
+</AnchorPane>
