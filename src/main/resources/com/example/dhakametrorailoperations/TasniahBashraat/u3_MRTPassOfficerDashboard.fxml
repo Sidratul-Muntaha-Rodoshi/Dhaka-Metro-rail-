@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="477.0" prefWidth="756.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dhakametrorailoperations.TasniahBashraat.u3_MRTPassOfficerDashboardViewController">
+   <children>
+      <Text layoutX="260.0" layoutY="42.0" strokeType="OUTSIDE" strokeWidth="0.0" text="MRT Pass Officer Dashboard">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Text>
+      <Button layoutX="72.0" layoutY="77.0" mnemonicParsing="false" onAction="#handlePassRegistrationButton" prefHeight="26.0" prefWidth="178.0" text="Register New MRT Pass" />
+      <Button layoutX="72.0" layoutY="155.0" mnemonicParsing="false" onAction="#handlePassActivationButton" prefHeight="26.0" prefWidth="178.0" text="Activate MRT Pass" />
+      <Button layoutX="72.0" layoutY="239.0" mnemonicParsing="false" onAction="#handlePassReplacementButton" prefHeight="26.0" prefWidth="178.0" text="Replace Lost/Damaged Pass" />
+      <Button layoutX="72.0" layoutY="327.0" mnemonicParsing="false" onAction="#handlePassRechargeButton" prefHeight="26.0" prefWidth="178.0" text="Recharge MRT Pass" />
+      <Button layoutX="389.0" layoutY="77.0" mnemonicParsing="false" onAction="#handleBlockPassButton" prefHeight="26.0" prefWidth="178.0" text="Block MRT Pass" />
+      <Button layoutX="389.0" layoutY="155.0" mnemonicParsing="false" onAction="#handleBalanceTransferButton" prefHeight="26.0" prefWidth="178.0" text="Transfer Remaining Balance" />
+      <Button layoutX="389.0" layoutY="239.0" mnemonicParsing="false" onAction="#handleTransactionHistoryButton" prefHeight="26.0" prefWidth="178.0" text="Transaction History" />
+      <Button layoutX="389.0" layoutY="327.0" mnemonicParsing="false" onAction="#handleUpdatePassengerInformationButton" text="Update Passenger Information" />
+      <Button layoutX="540.0" layoutY="414.0" mnemonicParsing="false" onAction="#handleLogoutButton" prefHeight="26.0" prefWidth="178.0" text="Logout" />
+   </children>
+</AnchorPane>
